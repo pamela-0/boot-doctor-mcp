@@ -1,6 +1,6 @@
 [project]
 name = "boot-doctor-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Real, deterministic MCP server for PC no-boot/no-display troubleshooting -- real beep-code tables and a rule-based diagnostic sequence, no LLM guessing at hardware causes."
 readme = "README.md"
 requires-python = ">=3.10"
