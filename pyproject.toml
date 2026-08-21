@@ -42,6 +42,7 @@ asyncio_mode = "strict"
 
 [project.scripts]
 boot-doctor-mcp = "boot_doctor_mcp.server:main"
+boot-doctor-mcp-install-skill = "boot_doctor_mcp.install_skill:main"
 
 [build-system]
 requires = ["hatchling"]

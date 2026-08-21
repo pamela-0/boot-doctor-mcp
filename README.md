@@ -49,6 +49,16 @@ Or run directly for local testing:
 python -m boot_doctor_mcp.server
 ```
 
+## Skill
+
+A `SKILL.md` ships inside this same package — not a separate download — and teaches Claude when and how to use these tools correctly (e.g. never guessing a BIOS type, never stating a broken component as fact from symptoms alone). Install it into your project:
+
+```bash
+boot-doctor-mcp-install-skill
+```
+
+Run it from the project root you want the skill active in — it writes to `.claude/skills/boot-doctor-mcp/SKILL.md` relative to your current directory.
+
 ## Development
 
 ```bash
